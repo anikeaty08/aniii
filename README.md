@@ -6,9 +6,9 @@ Case study for **Machine Learning (BAI503)**, BMS Institute of Technology and Ma
 
 ## Run it
 
-Everything is in one notebook: [`phishing_pipeline.ipynb`](phishing_pipeline.ipynb). The dataset is embedded inside it, so there is nothing else to download. Open it and choose **Run All** (about 20 seconds on a laptop CPU).
+Everything is in one notebook: [`phishing_pipeline.ipynb`](phishing_pipeline.ipynb). The first cell downloads the dataset from UCI (internet needed). Open it and choose **Run All** (about 5 minutes on a laptop CPU).
 
-The notebook is a condensed version of the full study below (8 models, one ensemble). The numbers in this README come from the full study.
+The notebook has about 140 cells: loading, cleaning, EDA, grouped splits, encoding, feature selection, 17 models, tuning, ensembles, confusion matrices, error analysis and importance. The numbers in this README come from the full study.
 
 ## Dataset
 
@@ -71,5 +71,5 @@ The test confusion matrix has 544 true negatives, 25 safe sites flagged, 28 phis
 
 | File | Purpose |
 |---|---|
-| `phishing_pipeline.ipynb` | Self-contained runnable pipeline with the dataset embedded |
+| `phishing_pipeline.ipynb` | Runnable pipeline that downloads the dataset |
 | `images/` | Figures used in this README |
